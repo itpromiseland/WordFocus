@@ -1,0 +1,8 @@
+{
+  "name": "wordfocus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "护眼背单词：跟着小球做眼球追视、视线在远近之间调焦，远处的单词浮现时选出释义。高考/考研/雅思/GRE 词库。",
+  "homepage": "https://itpromiseland.github.io/WordFocus/",
+  "license": "UNLICENSED"
+}
